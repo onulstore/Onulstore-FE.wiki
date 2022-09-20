@@ -68,7 +68,7 @@
     
 
 6. 깃헙 레포지토리에서  **develop** **⬅️ 작업한 브랜치**로 PR을 작성합니다. (🚨중요🚨)
-    - PR 내용부분에 `solve #이슈번호` 로 이슈를 연결하고 작성합니다.
+    - PR 템플릿 양식에 맞게 작성합니다.
     - 만약 관련 이슈가 마무리 되었다면 직접 Close버튼을 눌러 닫아줍니다.
     - Pull Request 등록 후에 팀원들에게 슬랙으로 등록 공지를 합니다.
     - [PR규칙](https://github.com/onulstore/Onulstore-FE/wiki/PR-%EA%B7%9C%EC%B9%99) 참조!
