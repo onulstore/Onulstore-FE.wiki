@@ -85,8 +85,6 @@
 
 ## 참고자료
 
-[TwoSpoon 템플릿](https://github.com/TeamCooks/TwoSpoon/tree/main/.github)
+[TwoSpoon GitHub 템플릿](https://github.com/TeamCooks/TwoSpoon/tree/main/.github)
 
 [https://www.notion.so/Front-End-bec7431cede14ea4afe842eb42ae9dea](https://www.notion.so/bec7431cede14ea4afe842eb42ae9dea)
-
-[PR 규칙](https://velog.io/@younoah/%EA%B9%83%ED%97%88%EB%B8%8C-%ED%98%91%EC%97%85)
