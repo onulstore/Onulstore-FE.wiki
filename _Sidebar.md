@@ -1,3 +1,4 @@
+<h1><a href="https://github.com/onulstore/Onulstore-FE/wiki">🏡 Home</h1>
 <h1>😎 Team rules</h1>
   <ul>
     <li><a href="https://github.com/onulstore/Onulstore-FE/wiki/%F0%9F%98%8E-Team-rules">작업순서</li>
