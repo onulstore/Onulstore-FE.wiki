@@ -73,7 +73,7 @@
     - Pull Request 등록 후에 팀원들에게 슬랙으로 등록 공지를 합니다.
     - [PR규칙](https://github.com/onulstore/Onulstore-FE/wiki/PR-%EA%B7%9C%EC%B9%99) 참조!
 
-7. 팀원들의 확인 메시지를 받고 팀장님은 `merge`를 진행합니다.
+7. 팀원들의 확인 메시지를 받고 PR을 올린 팀원은 `merge`를 진행합니다.
     - `merge`된 후 다른 팀원들은 업데이트된 **develop** 브랜치를 pull 받아 최신화를 유지합니다.
         
         ```bash
